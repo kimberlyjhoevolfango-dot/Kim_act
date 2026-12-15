@@ -108,7 +108,7 @@ export default function App() {
     }
   };
 
-  // Start editing a note.
+  // ngadi naman an sa pag start san editing note
   const startEditing = (note) => {
     setEditingId(note.id);
     setEditingText(note.text);
