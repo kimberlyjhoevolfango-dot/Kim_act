@@ -39,7 +39,8 @@ export default function App() {
     getSavedNotes();
   }, []);
 
-  // CREATE: Add a new note.
+
+  // ngadi naman an sa pag create a new note para sa atun activity
   const addNote = async () => {
     const text = newNote.trim();
 
