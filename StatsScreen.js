@@ -14,7 +14,7 @@ import { formatAmount as money } from "../utils/currency";
  * Shows this month's spending information.
  */
 export function StatsScreen({ expenses, monthTotal }) {
-  // Find the amount of the largest expense in the current month.
+  // ngadi naman an pag biling san dako na expense yana nga bulan
   const highest = expenses.reduce(
     (max, expense) => Math.max(max, expense.amount),
     0,
