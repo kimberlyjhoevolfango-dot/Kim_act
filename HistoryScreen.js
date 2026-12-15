@@ -1,3 +1,4 @@
+// These imports give your expense tracker screen everything it needs.
 import { useState } from "react";
 import { Ionicons } from "@expo/vector-icons";
 import { Alert, TextInput, View } from "react-native";
