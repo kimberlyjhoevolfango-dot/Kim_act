@@ -14,7 +14,7 @@ import {
 import { loadNotes, saveNotes } from './StorageService';
 import NoteItem from './NoteItem';
 import styles from './styles';
-
+// ngadi an pag export para sa pag function san app
 export default function App() {
   const [notes, setNotes] = useState([]);
   const [newNote, setNewNote] = useState('');
