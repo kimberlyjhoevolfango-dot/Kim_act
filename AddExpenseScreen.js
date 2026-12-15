@@ -13,7 +13,7 @@ import {
   expenseTrackerStyles as styles,
 } from "../styles/expenseTrackerStyles";
 
-// This is the largest number of quick-add shortcuts the screen can show.
+// ngadi naman an largest number san pag quick add shortcuts 
 const maxQuickAdds = 6;
 
 /**
