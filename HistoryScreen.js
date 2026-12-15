@@ -36,6 +36,7 @@ export function HistoryScreen({ expenses, today, onDelete }) {
 
   return (
     <>
+    // This code displays the history screen.
       <Header eyebrow="YOUR ACTIVITY" title="History" />
       <View style={styles.searchBox}>
         <Ionicons name="search-outline" size={20} color={colors.muted} />
