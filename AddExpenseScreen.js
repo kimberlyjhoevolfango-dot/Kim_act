@@ -42,7 +42,7 @@ export function AddExpenseScreen({
     }
   };
 
-  // Copy a shortcut's label and amount into the expense form.
+  // ngadi an sa pag copy san shortcut's label and amount into the expense form.
   const applyQuickAdd = (quickAdd) => {
     setAmount(quickAdd.amount);
     setDescription(quickAdd.label);
