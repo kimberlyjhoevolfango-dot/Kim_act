@@ -50,6 +50,7 @@ export function AddExpenseScreen({
 
   return (
     <>
+    // displays the screen header
       <Header
         eyebrow="NEW TRANSACTION"
         title="Add expense"
