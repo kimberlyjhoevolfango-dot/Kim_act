@@ -41,7 +41,8 @@ export function StatsScreen({ expenses, monthTotal }) {
       <Text style={styles.helperText}>
         Insights from your spending this month.
       </Text>
-    // displays three stats cards:Daily Average,Highest Expense,Top Category.
+
+    // ngadi an tulo na stats card an daily average highest expense ngansan top category
       <View style={styles.statGrid}>
         <StatCard
           label="Daily average"
@@ -69,7 +70,7 @@ export function StatsScreen({ expenses, monthTotal }) {
             Add an expense to see your category breakdown.
           </Text>
         ) : (
-          // Displays a progress bar and amount spent for every category.
+        
           // Ngadi an progress bar ngansan amount spent para sa every category
           categoryTotals
             .filter((category) => category.total > 0)
