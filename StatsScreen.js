@@ -31,7 +31,7 @@ export function StatsScreen({ expenses, monthTotal }) {
     (top, category) => (category.total > top.total ? category : top),
     categoryTotals[0],
   );
-  // Divide this month's total by the number of days reached so far.
+  // ngadi an pag divide san total amount sine na bulan
   const average = monthTotal / new Date().getDate();
 
   return (
