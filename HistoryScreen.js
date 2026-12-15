@@ -48,6 +48,7 @@ export function HistoryScreen({ expenses, today, onDelete }) {
           style={styles.searchInput}
         />
       </View>
+        // Displays matching transactions.
       <ExpenseList
         expenses={filteredExpenses}
         title="All transactions"
