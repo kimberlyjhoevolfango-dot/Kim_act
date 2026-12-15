@@ -70,6 +70,7 @@ export function StatsScreen({ expenses, monthTotal }) {
           </Text>
         ) : (
           // Displays a progress bar and amount spent for every category.
+          // Ngadi an progress bar ngansan amount spent para sa every category
           categoryTotals
             .filter((category) => category.total > 0)
             .map((category) => (
