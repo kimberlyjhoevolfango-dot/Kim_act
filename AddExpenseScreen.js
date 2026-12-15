@@ -59,6 +59,7 @@ export function AddExpenseScreen({
             accessibilityRole="button"
             accessibilityLabel="Close add expense"
           >
+              // Displays an icon inside the button
             <Ionicons name="close" size={24} color={colors.navy} />
           </Pressable>
         }
