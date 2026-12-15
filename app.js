@@ -22,7 +22,7 @@ export default function App() {
   const [editingText, setEditingText] = useState('');
   const [loading, setLoading] = useState(true);
 
-  // READ: Load saved notes when the app starts.
+  // Ngadi naman an pag read kapag an save notes when an app nag start
   useEffect(() => {
     const getSavedNotes = async () => {
       try {
