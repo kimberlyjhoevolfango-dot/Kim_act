@@ -67,7 +67,7 @@ export default function App() {
     }
   };
 
-  // UPDATE: Edit an existing note.
+  // ngadi an sa pag edit san existing note
   const updateNote = async (id) => {
     const text = editingText.trim();
 
