@@ -34,7 +34,7 @@ export function AddExpenseScreen({
   const [selectedCategory, setSelectedCategory] = useState("food");
 
   // Send the form values to the parent screen.
-  // Clear the amount and description only after a valid expense is saved.
+  // ngadi an sa pag cleat san amount ngansan description pagkatapos ma save san valid expense
   const submitExpense = () => {
     if (onSubmit({ description, amount, category: selectedCategory })) {
       setDescription("");
